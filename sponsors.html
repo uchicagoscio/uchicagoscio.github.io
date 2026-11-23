@@ -183,27 +183,32 @@
         }
         
         .image-gallery {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-            padding: 40px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            padding: 20px;
             max-width: 1200px;
             margin: 0 auto;
-            background: #f9f9f9;
+            background: transparent;
         }
-
+        
         .image-item {
             text-align: center;
         }
-
+        
         .image-item img {
-            max-width: 200px;
+            max-width: 250px;
+            max-height: 100px;
+            width: auto;
             height: auto;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+            object-fit: contain;
+            border-radius: 0;
+            box-shadow: none;
             transition: transform 0.3s ease;
         }
-
+        
         .image-item img:hover {
             transform: scale(1.05);
         }
@@ -355,10 +360,13 @@
         <div class="image-gallery">
             <div class="image-item">
                 <img src="../images/jane_street_logo.png" alt="Jane Street Logo">
+            </div>
             <div class="image-item">
                 <img src="../images/citadel.png" alt="Citadel Securities Logo">
+            </div>
             <div class="image-item">
                 <img src="../images/uchicago_bscd.png" alt="UChicago BSCD Logo">
+            </div>
         </div>
     </div>
     
